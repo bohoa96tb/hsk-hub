@@ -15,21 +15,6 @@
   },
   "lessons": [
     {
-      "id": "lesson-mx1euqgg-8c47812ef3a0",
-      "title": "HSK 1 · Bài 1 — Làm quen và giới thiệu",
-      "app": "hazi-viet",
-      "url": "https://bohoa96tb.github.io/hazi-viet/vocabulary.html?word=hz-h1-64d354d405bb",
-      "note": "",
-      "stage": 2,
-      "nextReviewDate": "2026-12-07",
-      "reviewHistory": [
-        "2026-11-29",
-        "2026-11-30"
-      ],
-      "createdAt": "2026-11-29T05:40:41.968Z",
-      "updatedAt": "2026-11-30T00:43:35.119Z"
-    },
-    {
       "id": "lesson-mx2jqrh8-061aa555ae1f",
       "title": "HSK 1 · Bài 2",
       "app": "hazi-viet",
