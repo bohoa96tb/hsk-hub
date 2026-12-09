@@ -10,8 +10,8 @@
   "stats": {
     "currentStreak": 1,
     "longestStreak": 2,
-    "totalReviews": 25,
-    "lastStudyDate": "2026-12-07"
+    "totalReviews": 26,
+    "lastStudyDate": "2026-12-10"
   },
   "lessons": [
     {
@@ -63,11 +63,13 @@
       "app": "hsk3.0",
       "url": "https://bohoa96tb.github.io/HSK3.0/#/lesson/hsk2-l03",
       "note": "",
-      "stage": 0,
-      "nextReviewDate": "2026-12-07",
-      "reviewHistory": [],
+      "stage": 1,
+      "nextReviewDate": "2026-12-13",
+      "reviewHistory": [
+        "2026-12-10"
+      ],
       "createdAt": "2026-12-07T06:55:50.818Z",
-      "updatedAt": "2026-12-07T06:55:50.818Z"
+      "updatedAt": "2026-12-09T23:40:17.132Z"
     }
   ]
 }
