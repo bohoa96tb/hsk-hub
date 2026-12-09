@@ -15,20 +15,6 @@
   },
   "lessons": [
     {
-      "id": "lesson-mx2jqrh8-061aa555ae1f",
-      "title": "HSK 1 · Bài 2",
-      "app": "hazi-viet",
-      "url": "https://bohoa96tb.github.io/hazi-viet/vocabulary.html?word=hz-h1-f05455e3c9c0",
-      "note": "",
-      "stage": 1,
-      "nextReviewDate": "2026-12-10",
-      "reviewHistory": [
-        "2026-12-07"
-      ],
-      "createdAt": "2026-11-30T00:45:20.924Z",
-      "updatedAt": "2026-12-07T05:51:28.074Z"
-    },
-    {
       "id": "lesson-mx2knn08-ef10bb8b3c30",
       "title": "HSK 2 · Bài 1 — 她请我们吃了北京烤鸭 (Cô ấy mời chúng tôi ăn vịt quay Bắc Kinh)",
       "app": "hsk3.0",
