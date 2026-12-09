@@ -10,7 +10,7 @@
   "stats": {
     "currentStreak": 1,
     "longestStreak": 2,
-    "totalReviews": 29,
+    "totalReviews": 30,
     "lastStudyDate": "2026-12-10"
   },
   "lessons": [
@@ -91,11 +91,13 @@
       "app": "hazi-viet",
       "url": "https://bohoa96tb.github.io/hazi-viet/vocabulary.html?word=hz-h1-9e4bde0a04dc",
       "note": "",
-      "stage": 0,
-      "nextReviewDate": "2026-12-10",
-      "reviewHistory": [],
+      "stage": 1,
+      "nextReviewDate": "2026-12-13",
+      "reviewHistory": [
+        "2026-12-10"
+      ],
       "createdAt": "2026-12-09T23:42:10.192Z",
-      "updatedAt": "2026-12-09T23:42:10.192Z"
+      "updatedAt": "2026-12-09T23:48:23.372Z"
     }
   ]
 }
